@@ -1,11 +1,24 @@
 # 咸鱼卖家助手｜Microsoft Store 版支持
 
-**开发者 LiGer · 2.25.0 用户版 · 简体中文界面**  
-适用于闲鱼卖家的第三方桌面工具，非闲鱼官方产品。需要 Windows x64、Microsoft Edge WebView2 运行时、网络及本人有权使用的卖家账号。功能受账号权限和平台网页变化影响，应用不能代替平台的身份核验或保证成交。
+**开发者 LiGer · 2.25.1 用户版 · 工作台为简体中文，示例支持中英文**  
+适用于闲鱼卖家的第三方桌面工具，非闲鱼官方产品。需要 Windows x64 和 Microsoft Edge WebView2 运行时。体验示例不需要闲鱼账号；操作实店需要联网并由本人授权登录。功能受账号权限和平台网页变化影响，应用不能代替平台的身份核验或保证成交。
 
 [隐私说明](STORE-PRIVACY.md) · [查看已知问题](https://github.com/liger19940629-gif/XianyuAssistant/issues) · [提交脱敏反馈](https://github.com/liger19940629-gif/XianyuAssistant/issues/new)
 
-## 第一次使用：先看清店铺，再开自动化
+## 不登录闲鱼，先试一笔虚构订单
+
+首次手动打开应用、尚未添加店铺时，选「体验示例店铺」。已经进入工作台？在「常用入口」旁也能找到它。右上角可切换 English。
+
+| 想试的功能 | 可以这样操作 | 预期结果 |
+| --- | --- | --- |
+| 关键词自动回复 | 选「打印尺寸」并点「测试规则」，再选「退款咨询」重新测试 | 尺寸问题会命中规则，退款问题留给人工处理。 |
+| AI 自动回复 | 分别选「商品细节」「能命中关键词」「退款承诺」，每次点「预览接待路径」 | 对比预写的 AI 补答、关键词优先和人工复核。示例不调用外部模型，不产生 AI 费用。 |
+| 自动发货 | 先在「尚未付款」「库存不足」下分别点「模拟订单通知」。换成「已确认付款」再试，随后点「重放付款通知」 | 前两种情况不交付；满足条件后只模拟交付一次，重复通知不会再次交付。 |
+| 未付款回访 | 到期前点「模拟已付款」。再点「换一轮新咨询」→「快进到期」→「前进 5 分钟」 | 前一轮回访取消；新一轮只预览一次询问。 |
+
+演示不联系买家，也不改变实店库存或设置。点「重置示例」可重来，关闭示例后进度不保留。**打开示例不会暂停正在运行的实店任务。** 商店应用内的体验计入 15 天试用。
+
+## 连接真实店铺：先核对账号，再开自动化
 
 1. **先加一个店。** 在店铺入口打开登录页，由本人完成平台验证。核对显示的店铺名，运行「连接自检」。不要在公开场合展示登录二维码。
 2. **先只查看。** 在「闲鱼消息」与「聊天记录」对照最近的会话。「商品管理」里先核对商品与店铺归属。本地聊天、订单台账不代表平台的全部历史。
@@ -37,4 +50,4 @@ AI 是可选功能，不是人工承诺。只允许处理有权提供的资料�
 
 提交问题时只写：商店版及版本号、Windows 版本、哪个页面、具体操作、期望与实际结果，以及是否能够稳定重现。可将店铺写为 A、商品写为 B。**请勿公开发送买家昵称、订单号、地址、聊天记录、登录二维码、Cookie、配对码、支付信息、密钥、真实卡密、原始日志和整包数据。**
 
-**English:** Independent third-party seller utility for the Xianyu marketplace. Sign in on the platform, verify the active store and start with automation off. The 15-calendar-day trial does not renew. Restore purchases using the original Store account. To report a problem or inappropriate AI output, pause the feature and [file a sanitized issue](https://github.com/liger19940629-gif/XianyuAssistant/issues/new).
+**English:** Independent third-party seller utility for the Xianyu marketplace. Choose English → Try sample shop for a local walkthrough without a marketplace account. The examples use fictional orders and do not send messages. For a live shop, sign in on the platform, verify the active store and start with automation off. The 15-calendar-day trial does not renew. Restore purchases using the original Store account. To report a problem or inappropriate AI output, pause the feature and [file a sanitized issue](https://github.com/liger19940629-gif/XianyuAssistant/issues/new).

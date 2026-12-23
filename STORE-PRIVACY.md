@@ -1,9 +1,15 @@
 # 咸鱼卖家助手｜商店版隐私说明
 
-**开发者：LiGer · Microsoft Store 用户版 2.25.0 · 2026-12-22**  
+**开发者：LiGer · Microsoft Store 用户版 2.25.1 · 2026-12-23**  
 这是适用于闲鱼卖家的第三方 Windows 桌面工具，并非闲鱼或阿里巴巴的官方产品，不代表平台。本页仅说明商店用户版。
 
 **请先看这一点：** 你以卖家身份处理的聊天、订单和交付资料中，可能有买家的个人信息。只管理自己有权管理的店铺，并在使用前取得处理这些信息所需的权限及同意。没有相应授权时，不要启用外部 AI、分享原文或向其他服务提供买家内容。
+
+## 不登录闲鱼，能体验什么？
+
+「体验示例店铺」使用虚构的商品、咨询和订单。你在示例中输入的测试语句只在本机匹配规则；AI 回复是预写范例，不会向模型发送内容。模拟交付和回访不会发送消息、扣减库存或修改实店。请勿在示例中输入真实买家信息、卡密或其他敏感内容。
+
+关闭示例后不保留演示进度；「重置示例」只清空本轮体验，不影响试用天数和实店数据。示例不会暂停已在运行的实店任务。进入正式工作台后，请按以下说明管理店铺和数据。
 
 ## 处理什么信息、为什么处理
 
@@ -35,4 +41,4 @@
 
 ---
 
-**English summary.** This independent seller tool is not affiliated with the marketplace. It processes authorized sessions, messages, listings, order and delivery records locally and with the platform. Optional AI can send permitted data to the configured client or cloud provider. Pause tasks before disabling connections, and protect local data and exports. Microsoft handles Store licensing and purchases. See [support](STORE-SUPPORT.md) for controls; do not submit sensitive information.
+**English summary.** This independent seller tool is not affiliated with the marketplace. The optional sample shop runs locally with fictional data and scripted AI examples. It does not contact buyers or change stock. Existing live tasks are not paused. It processes authorized sessions, messages, listings, order and delivery records locally and with the platform. Optional AI can send permitted data to the configured client or cloud provider. Pause tasks before disabling connections, and protect local data and exports. Microsoft handles Store licensing and purchases. See [support](STORE-SUPPORT.md) for controls; do not submit sensitive information.
